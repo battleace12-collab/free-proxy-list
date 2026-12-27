@@ -1,6 +1,5 @@
 https://huggingface.co/datasets/Taventix/proxy-scraper-snapshots/viewer/default/train?p=149
 https://webtoolkits.net/es/lista-proxy-gratis?page=1
-https://hide-my-name.me/proxy-list/?start=264
 https://www.freeproxy.world/?type=&anonymity=&country=&speed=&port%20%20=&page=861
 https://www.freeproxy.world/?type=&anonymity=&country=&speed=&port%20%20=37&page=2
 https://topfreeproxylist.com/es/protocol/socks5?page=24

@@ -1,9 +1,6 @@
 https://raw.githubusercontent.com/ahahaabas/socks4-proxy-feed/main/http.txt
 https://huggingface.co/datasets/Taventix/proxy-scraper-snapshots/viewer/default/train?p=149
 https://webtoolkits.net/es/lista-proxy-gratis?page=1
-https://hide-my-name.me/proxy-list/?start=2836
-https://hide-my-name.me/proxy-list/?start=10880
-https://hide-my-name.me/proxy-list/?start=264
 https://WWW.freeproxy.world/?type=socks4&page=299
 https://topfreeproxylist.com/es/protocol/socks5?page=24
 https://publicvpnlist.com/proxies/export.php?country=IN&amp;source=proxyscrape0&amp;format=txt

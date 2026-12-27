@@ -2,7 +2,6 @@ https://raw.githubusercontent.com/ahahaabas/socks4-proxy-feed/main/http.txt
 https://scrappey.com/tools/free-proxy-lists/country/gt
 https://t.me/s/AR14N24B?q=%23proxy&after=46820
 https://mobihub.biz/de/freeproxy/tt?page=2
-https://mobihub.biz/ar/freeproxy/cr/http?page=2
 https://mobihub.biz/es/freeproxy/mt?page=2
 https://huggingface.co/datasets/Taventix/proxy-scraper-snapshots/viewer/default/train?p=149
 https://advanced.name/tr/bedava-proxy-listesi?type=http&anon=transparent&page=3
@@ -10,11 +9,7 @@ https://t.me/s/ProxyFa10/11722
 https://t.me/s/ProxyMtAlpha/4152
 https://hide-my-name.club/proxy-list/?start=7040
 https://webtoolkits.net/es/lista-proxy-gratis?page=1
-https://hide-my-name.me/proxy-list/?start=2836
 https://hixxxx.name/proxy-list/?start=32
-https://hide-my-name.me/proxy-list/?start=1450
-https://hide-my-name.me/proxy-list/?start=10880
-https://hide-my-name.me/proxy-list/?start=264
 https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcbonte.github.io%2Fhaproxy-dconv%2F1.9%2Fconfiguration.html%232.3&data=02%7C01%7C%7Cc2d173a38dcf4f74c6f108d7054048e4%7Cd78b7929c2a34897ae9a7d8f8dc1a1cf%7C0%7C0%7C636983645968605647&sdata=lCLgmDfHJRAbfW8q%2BEM6o%2BhsBsZzD6P53EVGdy7zFmo%3D&reserved=0
 https://www.freeproxy.world/?type=&anonymity=&country=&speed=&port%20%20=&page=861
 https://freeproxy.world/?type=http&page=867
@@ -31,7 +26,6 @@ https://socks5proxies.com/free-proxy-list/?protocol=http&limit=25&offset=150
 https://raw.githubusercontent.com/zevtyardt/proxy-list/master/output/by-country/pe-http.txt
 https://advanced.name/cn/mianfei-daili-liebiao?country=uy
 https://mobihub.biz/fr/freeproxy/af/http
-https://api.proxyscrape.com/v4/free-proxy-list/get?request=get_proxies&protocol=http&proxy_format=ipport&format=text&timeout=20000&country=ar&page=4
 https://bgp.he.net/AS134090
 https://t.me/s/vmesc?after=14340
 https://topfreeproxylist.com/it/protocol/socks5?page=27
@@ -39,7 +33,6 @@ https://www.freeproxy.world/?type=&anonymity=&country=AM&page=51https://freeprox
 https://www.freeproxy.world/?type=&anonymity=&country=AM&page=77https://freeproxylist.ru/country/it?page=4
 https://mobihub.biz/de/freeproxy/tj/http?page=2
 https://tgproxy.pink/fa/stable/
-https://t.me/s/DeamNet_proxy?before=55708
 https://cyber-gateway.net/nfo/7041-japan-proxy-server-site
 https://papaproxy.net/ru/country/kazakhstan.php
 https://cyber-gateway.net/nfo/38324-malwarebytes-proxy-server
