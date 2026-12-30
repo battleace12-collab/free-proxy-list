@@ -10,11 +10,26 @@ Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before 
 **Updated:** 2026-12-30 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-12-28 · **This batch:** 37 sources · 100 proxies · 100 ping proxies
 
 
-## Today's free proxies (1) — 2026-12-30
+## Today's free proxies (16) — 2026-12-30
 Checked by loading a full web page through each one in a real browser. They change every day — copy, test, use.
 
 ```
 103.130.61.61:8081
+102.244.78.61:8083
+102.244.78.61:8082
+102.244.78.61:8084
+176.111.37.5:39811
+185.195.254.72:5432
+52.74.26.202:8080
+200.115.188.52:8080
+78.186.146.140:3310
+219.112.242.126:8080
+88.249.70.246:3310
+213.254.136.106:3310
+85.105.151.140:3310
+92.124.222.138:81
+85.105.24.85:3310
+160.16.68.153:8080
 ```
 More: [`proxies.txt`](proxies.txt) (100 today) · [`ping-proxies.txt`](ping-proxies.txt) (100)
 Need more than 100? Full daily list by country & protocol → [addgood.dpdns.org/en/proxies](https://addgood.dpdns.org/en/proxies?from=gh)
@@ -75,5 +90,7 @@ Need the proxies themselves for ping / light HTTP requests, or traffic sent for 
 - Found a dead link? Open an issue — it is removed on the next run.
 
 ⭐ Star the repo if it saves you time — fresh proxies every day, new sources every 3 days.
+
+📣 **Follow on Telegram for daily free proxies** (HTTP · HTTPS · SOCKS5) → [t.me/addgood_free_proxies](https://t.me/addgood_free_proxies)
 
 <sub>Tags: #ADGood #addgood #FreeProxy #FreeProxyList #ProxyList #ProxySources #ProxyScraper #HTTPProxy #HTTPSProxy #SOCKS4 #SOCKS5 #PingProxy #ProxyChecker #DailyProxy #KoreaProxy #ProxyByCountry #WebTraffic #PingTraffic #addgood.dpdns.org — https://addgood.dpdns.org/?from=gh</sub>
