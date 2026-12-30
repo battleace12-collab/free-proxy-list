@@ -10,7 +10,7 @@ Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before 
 **Updated:** 2026-12-30 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-12-28 · **This batch:** 37 sources · 100 proxies · 100 ping proxies
 
 
-## Today's free proxies (16) — 2026-12-30
+## Today's free proxies (11) — 2026-12-30
 Checked by loading a full web page through each one in a real browser. They change every day — copy, test, use.
 
 ```
@@ -25,11 +25,6 @@ Checked by loading a full web page through each one in a real browser. They chan
 78.186.146.140:3310
 219.112.242.126:8080
 88.249.70.246:3310
-213.254.136.106:3310
-85.105.151.140:3310
-92.124.222.138:81
-85.105.24.85:3310
-160.16.68.153:8080
 ```
 More: [`proxies.txt`](proxies.txt) (100 today) · [`ping-proxies.txt`](ping-proxies.txt) (100)
 Need more than 100? Full daily list by country & protocol → [addgood.dpdns.org/en/proxies](https://addgood.dpdns.org/en/proxies?from=gh)
@@ -54,7 +49,7 @@ The full, continuously re-checked catalog — **263,434 sources across 222 count
 
 Need the proxies themselves for ping / light HTTP requests, or traffic sent for you? → [AD Good — ping proxies & traffic](https://addgood.dpdns.org/en/traffic?from=gh)
 
-🆓 **Free proxies every day on Telegram** (HTTP / SOCKS5 / SOCKS4, re-tested the same day) → [t.me/goodproxy111](https://t.me/goodproxy111)
+🆓 **Free proxies every day on Telegram** (HTTP / SOCKS5 / SOCKS4, re-tested the same day) → [t.me/addgood_free_proxies](https://t.me/addgood_free_proxies)
 
 ### Live sources by country (top 15)
 | Country | Sources |
