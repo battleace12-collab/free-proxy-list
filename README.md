@@ -1,5 +1,8 @@
 # Free Proxy List & Free Proxy Sources — HTTP, HTTPS, SOCKS4, SOCKS5 proxy list, checked daily
 
+> [!TIP]
+> This repo is a free daily sample (37 of 237,090 live sources we check). The full list — by country, port and protocol, re-checked every day — is at **[addgood.dpdns.org](https://addgood.dpdns.org/en/?from=gh)**.
+
 A daily-updated **free proxy list** with **free proxy sources** — **HTTP proxy, HTTPS proxy, SOCKS4 and SOCKS5 proxy list**, re-checked every day.
 This repo is a **free sample of 37 proxy source URLs** (raw lists, APIs, pages) that each returned **10+ proxies (ip:port) when we opened them in the last 24 hours**.
 Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before anything is published.
@@ -7,17 +10,14 @@ Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before 
 **Updated:** 2026-12-30 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-12-28 · **This batch:** 37 sources · 100 proxies · 100 ping proxies
 
 
-## Today's free proxies (5) — 2026-12-30
+## Today's free proxies (1) — 2026-12-30
 Checked by loading a full web page through each one in a real browser. They change every day — copy, test, use.
 
 ```
 103.130.61.61:8081
-102.244.78.61:8083
-102.244.78.61:8082
-102.244.78.61:8084
-176.111.37.5:39811
 ```
 More: [`proxies.txt`](proxies.txt) (100 today) · [`ping-proxies.txt`](ping-proxies.txt) (100)
+Need more than 100? Full daily list by country & protocol → [addgood.dpdns.org/en/proxies](https://addgood.dpdns.org/en/proxies?from=gh)
 
 | File | What's inside |
 |---|---|
