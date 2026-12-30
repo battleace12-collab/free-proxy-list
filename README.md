@@ -1,12 +1,13 @@
-# Free Proxy Sources, Free Proxies & Free Ping Proxies — checked daily, fresh proxies every day, new sources every 3 days
+# Free Proxy List & Free Proxy Sources — HTTP, HTTPS, SOCKS4, SOCKS5 proxy list, checked daily
 
-A **free sample of 37 proxy source URLs** (raw lists, APIs, pages) that each returned **10+ proxies (ip:port) when we opened them in the last 24 hours**.
+A daily-updated **free proxy list** with **free proxy sources** — **HTTP proxy, HTTPS proxy, SOCKS4 and SOCKS5 proxy list**, re-checked every day.
+This repo is a **free sample of 37 proxy source URLs** (raw lists, APIs, pages) that each returned **10+ proxies (ip:port) when we opened them in the last 24 hours**.
 Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before anything is published.
 
 **Updated:** 2026-12-30 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-12-28 · **This batch:** 37 sources · 100 proxies · 100 ping proxies
 
 
-## Today's free proxies (20) — 2026-12-30
+## Today's free proxies (5) — 2026-12-30
 Checked by loading a full web page through each one in a real browser. They change every day — copy, test, use.
 
 ```
@@ -15,21 +16,6 @@ Checked by loading a full web page through each one in a real browser. They chan
 102.244.78.61:8082
 102.244.78.61:8084
 176.111.37.5:39811
-185.195.254.72:5432
-52.74.26.202:8080
-200.115.188.52:8080
-78.186.146.140:3310
-219.112.242.126:8080
-88.249.70.246:3310
-213.254.136.106:3310
-85.105.151.140:3310
-92.124.222.138:81
-85.105.24.85:3310
-160.16.68.153:8080
-95.6.2.209:3310
-88.250.69.96:3310
-85.105.101.190:3310
-85.96.206.100:3310
 ```
 More: [`proxies.txt`](proxies.txt) (100 today) · [`ping-proxies.txt`](ping-proxies.txt) (100)
 
