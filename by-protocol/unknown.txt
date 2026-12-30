@@ -15,4 +15,3 @@ https://stormsia.github.io/proxy-list/country/br?page=12
 https://socks5proxies.com/free-proxy-list/port/66426
 https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/KG/data.csv
 https://mobihub.biz/freeproxy/cn
-https://tgproxy.pink/tr/country/nl/

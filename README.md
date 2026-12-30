@@ -5,13 +5,25 @@ Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before 
 
 **Updated:** 2026-12-30 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-12-28 · **This batch:** 40 sources · 100 proxies · 100 ping proxies
 
+**Last checked:** 2026-12-30 02:30 UTC — every item below was re-opened today; dead ones were removed · **alive now:** 37 sources · 54 proxies · 46 ping proxies
 
-## Today's free proxies (2) — 2026-12-30
+
+
+## Today's free proxies (11) — 2026-12-30
 Checked by loading a full web page through each one in a real browser. They change every day — copy, test, use.
 
 ```
 103.130.61.61:8081
 176.111.37.5:39811
+185.195.254.72:5432
+52.74.26.202:8080
+78.186.146.140:3310
+219.112.242.126:8080
+85.105.151.140:3310
+92.124.222.138:81
+85.105.24.85:3310
+160.16.68.153:8080
+95.6.2.209:3310
 ```
 More: [`proxies.txt`](proxies.txt) (100 today) · [`ping-proxies.txt`](ping-proxies.txt) (100)
 
@@ -20,8 +32,8 @@ More: [`proxies.txt`](proxies.txt) (100 today) · [`ping-proxies.txt`](ping-prox
 | [`sources.txt`](sources.txt) | One URL per line — paste into your scraper / checker |
 | [`sources.tsv`](sources.tsv) | URL · proxies found · top countries · protocol · last checked |
 | [`by-protocol/`](by-protocol) | Same sample split by protocol — `http.txt` · `socks4.txt` · `socks5.txt` (a source serving several protocols is in each) |
-| [`proxies.txt`](proxies.txt) | 100 free proxies (ip:port) that loaded a full web page in a real browser at last check |
-| [`ping-proxies.txt`](ping-proxies.txt) | 100 free proxies for ping / light requests, checked daily |
+| [`proxies.txt`](proxies.txt) | 54 free proxies (ip:port) that loaded a full web page in a real browser at last check |
+| [`ping-proxies.txt`](ping-proxies.txt) | 46 free proxies for ping / light requests, checked daily |
 | [`stats.json`](stats.json) | Machine-readable counts |
 
 ## How it works
@@ -72,4 +84,4 @@ Need the proxies themselves for ping / light HTTP requests, or traffic sent for 
 
 ⭐ Star the repo if it saves you time — fresh proxies every day, new sources every 3 days.
 
-<sub>Tags: #ADGood #addgood #FreeProxy #FreeProxyList #ProxyList #ProxySources #ProxyScraper #HTTPProxy #HTTPSProxy #SOCKS4 #SOCKS5 #PingProxy #ProxyChecker #DailyProxy #KoreaProxy #ProxyByCountry #WebTraffic #PingTraffic #addgood.dpdns.org — https://addgood.dpdns.org</sub>
+<sub>Tags: #ADGood #addgood #FreeProxy #FreeProxyList #ProxyList #ProxySources #ProxyScraper #HTTPProxy #HTTPSProxy #SOCKS4 #SOCKS5 #PingProxy #ProxyChecker #DailyProxy #KoreaProxy #ProxyByCountry #WebTraffic #SEOTraffic #PingTraffic #TrafficBot #NaverTraffic #GoogleTraffic #RankBoost #addgood.dpdns.org — https://addgood.dpdns.org</sub>

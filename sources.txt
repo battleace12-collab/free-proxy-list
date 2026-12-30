@@ -12,7 +12,6 @@ https://mobihub.biz/de/freeproxy/mq/http?page=2
 https://freeproxylist.ru/protocol/http?page=46
 https://t.me/s/SOSkeyNET?before=47899
 https://t.me/s/V2rayProxy?before=443
-https://mobihub.biz/he/freeproxy/ir/socks5
 https://hidethe.fun/proxy-list/?start=10624
 https://topfreeproxylist.com/es/country/ar
 https://topfreeproxylist.com/ms/?page=110
@@ -34,7 +33,5 @@ https://jp.freevpnnode.com/free-proxy-for-estonia?page=4
 https://mobihub.biz/vi/freeproxy/zw/socks5
 https://cyber-gateway.net/nfo/30711-muzmo-proxy
 https://www.freevpnnode.com/free-proxy-for-bosnia-and-herzegovina
-https://tgproxy.pink/tr/country/nl/
 https://cyber-gateway.net/nfo/38258-firefox-proxy-download
 https://cyber-gateway.net/nfo/21705-tales-of-the-unexpected-proxy
-https://mobihub.biz/zh/freeproxy/sr/http
