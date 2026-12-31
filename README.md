@@ -9,6 +9,9 @@ Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before 
 
 **Updated:** 2026-12-31 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-12-31 · **This batch:** 50 sources · 100 proxies · 100 ping proxies
 
+**Last checked:** 2026-12-31 02:30 UTC — every item below was re-opened today; dead ones were removed · **alive now:** 47 sources · 53 proxies · 48 ping proxies
+
+
 
 ## Today's free proxies (20) — 2026-12-31
 Checked by loading a full web page through each one in a real browser. They change every day — copy, test, use.
@@ -43,8 +46,8 @@ Need more than 100? Full daily list by country & protocol → [addgood.dpdns.org
 | [`sources.txt`](sources.txt) | One URL per line — paste into your scraper / checker |
 | [`sources.tsv`](sources.tsv) | URL · proxies found · top countries · protocol · last checked |
 | [`by-protocol/`](by-protocol) | Same sample split by protocol — `http.txt` · `socks4.txt` · `socks5.txt` (a source serving several protocols is in each) |
-| [`proxies.txt`](proxies.txt) | 100 free proxies (ip:port) that loaded a full web page in a real browser at last check |
-| [`ping-proxies.txt`](ping-proxies.txt) | 100 free proxies for ping / light requests, checked daily |
+| [`proxies.txt`](proxies.txt) | 53 free proxies (ip:port) that loaded a full web page in a real browser at last check |
+| [`ping-proxies.txt`](ping-proxies.txt) | 48 free proxies for ping / light requests, checked daily |
 | [`stats.json`](stats.json) | Machine-readable counts |
 
 ## How it works
@@ -52,8 +55,8 @@ Need more than 100? Full daily list by country & protocol → [addgood.dpdns.org
 2. Every source is opened, every `ip:port` is extracted and geolocated, and sources not re-checked within 3 days are dropped.
 3. Every day a fresh set of proxies and ping proxies is published; every 3 days a new random slice of the live sources — items from earlier batches are not repeated.
 
-## Full list (243,352 live sources)
-The full, continuously re-checked catalog — **243,352 sources across 223 countries and 65,016 ports**, filterable by country / port / protocol — is available at
+## Full list (270,392 live sources)
+The full, continuously re-checked catalog — **270,392 sources across 223 countries and 65,016 ports**, filterable by country / port / protocol — is available at
 👉 **[AD Good — proxy sources by country](https://addgood.dpdns.org/en/proxies?from=gh)**
 
 Need the proxies themselves for ping / light HTTP requests, or traffic sent for you? → [AD Good — ping proxies & traffic](https://addgood.dpdns.org/en/traffic?from=gh)
@@ -64,30 +67,30 @@ Need the proxies themselves for ping / light HTTP requests, or traffic sent for 
 ### Live sources by country (top 15)
 | Country | Sources |
 |---|---|
-| US | 141,137 |
-| DE | 48,957 |
-| RU | 46,207 |
-| GB | 42,389 |
-| CA | 42,336 |
-| NL | 38,187 |
-| SG | 34,785 |
-| FR | 33,998 |
-| AE | 30,467 |
-| SC | 30,447 |
-| CN | 25,947 |
-| ID | 25,479 |
-| IN | 23,983 |
-| RO | 22,501 |
-| VN | 21,324 |
+| US | 156,819 |
+| DE | 54,397 |
+| RU | 51,342 |
+| GB | 47,099 |
+| CA | 47,040 |
+| NL | 42,431 |
+| SG | 38,650 |
+| FR | 37,776 |
+| AE | 33,853 |
+| SC | 33,831 |
+| CN | 28,830 |
+| ID | 28,311 |
+| IN | 26,648 |
+| RO | 25,002 |
+| VN | 23,694 |
 
 ### By protocol
 | Protocol | Sources |
 |---|---|
-| http | 96,294 |
-| unknown / mixed | 83,733 |
-| https | 66,848 |
-| socks5 | 52,102 |
-| socks4 | 45,880 |
+| http | 106,994 |
+| unknown / mixed | 93,037 |
+| https | 74,276 |
+| socks5 | 57,892 |
+| socks4 | 50,978 |
 
 ## Notes
 - These are **source URLs**, not proxies. Free proxies come and go — always verify before use.
@@ -97,3 +100,5 @@ Need the proxies themselves for ping / light HTTP requests, or traffic sent for 
 ⭐ Star the repo if it saves you time — fresh proxies every day, new sources every 3 days.
 
 📣 **Follow on Telegram for daily free proxies** (HTTP · HTTPS · SOCKS5) → [t.me/addgood_free_proxies](https://t.me/addgood_free_proxies)
+
+<sub>Tags: #ADGood #addgood #FreeProxy #FreeProxyList #ProxyList #ProxySources #ProxyScraper #HTTPProxy #HTTPSProxy #SOCKS4 #SOCKS5 #PingProxy #ProxyChecker #DailyProxy #KoreaProxy #ProxyByCountry #WebTraffic #SEOTraffic #PingTraffic #TrafficBot #NaverTraffic #GoogleTraffic #RankBoost #addgood.dpdns.org — https://addgood.dpdns.org</sub>
