@@ -1,16 +1,16 @@
 # Free Proxy List & Free Proxy Sources — HTTP, HTTPS, SOCKS4, SOCKS5 proxy list, checked daily
 
 > [!TIP]
-> This repo is a free daily sample (37 of 237,090 live sources we check). The full list — by country, port and protocol, re-checked every day — is at **[addgood.dpdns.org](https://addgood.dpdns.org/en/?from=gh)**.
+> This repo is a free daily sample (37 of 241,506 live sources we check). The full list — by country, port and protocol, re-checked every day — is at **[addgood.dpdns.org](https://addgood.dpdns.org/en/?from=gh)**.
 
 A daily-updated **free proxy list** with **free proxy sources** — **HTTP proxy, HTTPS proxy, SOCKS4 and SOCKS5 proxy list**, re-checked every day.
 This repo is a **free sample of 37 proxy source URLs** (raw lists, APIs, pages) that each returned **10+ proxies (ip:port) when we opened them in the last 24 hours**.
 Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before anything is published.
 
-**Updated:** 2026-12-30 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-12-28 · **This batch:** 37 sources · 100 proxies · 100 ping proxies
+**Updated:** 2026-12-31 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-12-28 · **This batch:** 37 sources · 100 proxies · 100 ping proxies
 
 
-## Today's free proxies (20) — 2026-12-30
+## Today's free proxies (20) — 2026-12-31
 Checked by loading a full web page through each one in a real browser. They change every day — copy, test, use.
 
 ```
@@ -48,12 +48,12 @@ Need more than 100? Full daily list by country & protocol → [addgood.dpdns.org
 | [`stats.json`](stats.json) | Machine-readable counts |
 
 ## How it works
-1. We keep a pool of ~1,624,000 candidate source URLs collected from public lists, repos and forums.
+1. We keep a pool of ~1,626,000 candidate source URLs collected from public lists, repos and forums.
 2. Every source is opened, every `ip:port` is extracted and geolocated, and sources not re-checked within 3 days are dropped.
 3. Every day a fresh set of proxies and ping proxies is published; every 3 days a new random slice of the live sources — items from earlier batches are not repeated.
 
-## Full list (237,090 live sources)
-The full, continuously re-checked catalog — **237,090 sources across 222 countries and 65,003 ports**, filterable by country / port / protocol — is available at
+## Full list (241,506 live sources)
+The full, continuously re-checked catalog — **241,506 sources across 222 countries and 65,016 ports**, filterable by country / port / protocol — is available at
 👉 **[AD Good — proxy sources by country](https://addgood.dpdns.org/en/proxies?from=gh)**
 
 Need the proxies themselves for ping / light HTTP requests, or traffic sent for you? → [AD Good — ping proxies & traffic](https://addgood.dpdns.org/en/traffic?from=gh)
@@ -64,30 +64,30 @@ Need the proxies themselves for ping / light HTTP requests, or traffic sent for 
 ### Live sources by country (top 15)
 | Country | Sources |
 |---|---|
-| US | 139,187 |
-| DE | 48,803 |
-| RU | 45,480 |
-| CA | 42,562 |
-| GB | 42,087 |
-| NL | 36,028 |
-| SG | 34,869 |
-| FR | 32,996 |
-| AE | 31,014 |
-| SC | 29,723 |
-| CN | 25,497 |
-| ID | 25,469 |
-| IN | 23,001 |
-| RO | 21,557 |
-| UA | 20,976 |
+| US | 140,507 |
+| DE | 48,786 |
+| RU | 45,932 |
+| CA | 42,224 |
+| GB | 42,217 |
+| NL | 38,030 |
+| SG | 34,625 |
+| FR | 33,905 |
+| AE | 30,318 |
+| SC | 30,302 |
+| CN | 25,789 |
+| ID | 25,378 |
+| IN | 23,865 |
+| RO | 22,451 |
+| VN | 21,197 |
 
 ### By protocol
 | Protocol | Sources |
 |---|---|
-| http | 92,888 |
-| unknown / mixed | 82,445 |
-| https | 65,023 |
-| socks5 | 50,967 |
-| socks4 | 45,596 |
+| http | 95,791 |
+| unknown / mixed | 82,608 |
+| https | 66,755 |
+| socks5 | 51,935 |
+| socks4 | 45,711 |
 
 ## Notes
 - These are **source URLs**, not proxies. Free proxies come and go — always verify before use.
