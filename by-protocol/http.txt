@@ -2,12 +2,7 @@ https://t.me/s/V2rayProxy?before=8682
 https://proxy-free.com/free-proxy-list/vanuatu
 https://rola-ip.co/ja/tools/free-proxy-list/country/NL/?page=1
 https://hixxxx.name/proxy-list/?start=260
-https://www.freeproxy.world/?type=&anonymity=&country=MX&page=84https://freeproxylist.ru/country/it?page=4
-https://www.freeproxy.world/?type=socks5&anonymity=&country=&speed=&port=&page=205
 https://publicvpnlist.com/proxies/export.php?source=proxio&amp;country=UZ&amp;format=txt
-https://www.freeproxy.world/?type=&anonymity=&country=&speed=&port=&page=797
-https://www.freeproxy.world/?type=&anonymity=&country=BR&page=10https://freeproxylist.ru/country/it?page=4
-https://www.freeproxy.world/?country=HK&amp;page=465&page=4
 https://justfreeproxies.com/free-proxy-list/hn?page=6
 https://topfreeproxylist.com/th/country/ca
 https://topfreeproxylist.com/tr/protocol/http?page=97
@@ -25,7 +20,6 @@ https://socks5proxies.com/free-proxy-list/protocol/http/?country=PORT&protocol=h
 https://topfreeproxylist.com/hi/country/eg?page=3
 https://advanced.name/pt/lista-de-proxies-gratis?country=tm&page=3
 https://publicvpnlist.com/proxies/https/?protocol=https&page=86
-https://topfreeproxylist.com/ar/country/ge?page=5
 https://topfreeproxylist.com/en/country/iq?page=5
 https://publicvpnlist.com/proxies/export.php?country=PH
 http://www.ip3366.net/?stype=&page=22
