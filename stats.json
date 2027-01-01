@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "sources_batch": "2026-12-31",
-  "sample": 41,
+  "sample": 39,
   "proxies": 100,
   "ping_proxies": 100,
-  "store_total_sources": 277755,
-  "countries": 223,
-  "ports": 65099
+  "store_total_sources": 250313,
+  "countries": 221,
+  "ports": 65047
 }
