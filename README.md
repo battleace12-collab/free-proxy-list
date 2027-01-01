@@ -1,16 +1,13 @@
 # Free Proxy List & Free Proxy Sources — HTTP, HTTPS, SOCKS4, SOCKS5 proxy list, checked daily
 
 > [!TIP]
-> This repo is a free daily sample (39 of 225,297 live sources we check). The full list — by country, port and protocol, re-checked every day — is at **[addgood.dpdns.org](https://addgood.dpdns.org/en/?from=gh)**.
+> This repo is a free daily sample (38 of 204,557 live sources we check). The full list — by country, port and protocol, re-checked every day — is at **[addgood.dpdns.org](https://addgood.dpdns.org/en/?from=gh)**.
 
 A daily-updated **free proxy list** with **free proxy sources** — **HTTP proxy, HTTPS proxy, SOCKS4 and SOCKS5 proxy list**, re-checked every day.
-This repo is a **free sample of 39 proxy source URLs** (raw lists, APIs, pages) that each returned **10+ proxies (ip:port) when we opened them in the last 24 hours**.
+This repo is a **free sample of 38 proxy source URLs** (raw lists, APIs, pages) that each returned **10+ proxies (ip:port) when we opened them in the last 24 hours**.
 Dead, empty, outdated (≤ 2024) and search-result URLs are filtered out before anything is published.
 
-**Updated:** 2027-01-01 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-12-31 · **This batch:** 39 sources · 100 proxies · 100 ping proxies
-
-**Last checked:** 2027-01-01 02:31 UTC — every item below was re-opened today; dead ones were removed · **alive now:** 38 sources · 66 proxies · 27 ping proxies
-
+**Updated:** 2027-01-01 (UTC) · **fresh proxies every day**, a **new source batch every 3 days** (never repeats a previous batch) · **Sources batch:** 2026-12-31 · **This batch:** 38 sources · 100 proxies · 100 ping proxies
 
 
 ## Today's free proxies (20) — 2027-01-01
@@ -34,9 +31,9 @@ Checked by loading a full web page through each one in a real browser. They chan
 85.105.101.190:3310
 85.96.206.100:3310
 88.249.121.148:3310
-95.9.197.88:3310
-88.249.183.148:3310
 88.225.228.254:3310
+176.88.249.34:3310
+95.9.47.222:3310
 ```
 More: [`proxies.txt`](proxies.txt) (100 today) · [`ping-proxies.txt`](ping-proxies.txt) (100)
 Need more than 100? Full daily list by country & protocol → [addgood.dpdns.org/en/proxies](https://addgood.dpdns.org/en/proxies?from=gh)
@@ -46,17 +43,17 @@ Need more than 100? Full daily list by country & protocol → [addgood.dpdns.org
 | [`sources.txt`](sources.txt) | One URL per line — paste into your scraper / checker |
 | [`sources.tsv`](sources.tsv) | URL · proxies found · top countries · protocol · last checked |
 | [`by-protocol/`](by-protocol) | Same sample split by protocol — `http.txt` · `socks4.txt` · `socks5.txt` (a source serving several protocols is in each) |
-| [`proxies.txt`](proxies.txt) | 66 free proxies (ip:port) that loaded a full web page in a real browser at last check |
-| [`ping-proxies.txt`](ping-proxies.txt) | 27 free proxies for ping / light requests, checked daily |
+| [`proxies.txt`](proxies.txt) | 100 free proxies (ip:port) that loaded a full web page in a real browser at last check |
+| [`ping-proxies.txt`](ping-proxies.txt) | 100 free proxies for ping / light requests, checked daily |
 | [`stats.json`](stats.json) | Machine-readable counts |
 
 ## How it works
-1. We keep a pool of ~1,622,000 candidate source URLs collected from public lists, repos and forums.
+1. We keep a pool of ~1,623,000 candidate source URLs collected from public lists, repos and forums.
 2. Every source is opened, every `ip:port` is extracted and geolocated, and sources not re-checked within 3 days are dropped.
 3. Every day a fresh set of proxies and ping proxies is published; every 3 days a new random slice of the live sources — items from earlier batches are not repeated.
 
-## Full list (250,331 live sources)
-The full, continuously re-checked catalog — **250,331 sources across 221 countries and 65,047 ports**, filterable by country / port / protocol — is available at
+## Full list (204,557 live sources)
+The full, continuously re-checked catalog — **204,557 sources across 219 countries and 64,942 ports**, filterable by country / port / protocol — is available at
 👉 **[AD Good — proxy sources by country](https://addgood.dpdns.org/en/proxies?from=gh)**
 
 Need the proxies themselves for ping / light HTTP requests, or traffic sent for you? → [AD Good — ping proxies & traffic](https://addgood.dpdns.org/en/traffic?from=gh)
@@ -67,30 +64,30 @@ Need the proxies themselves for ping / light HTTP requests, or traffic sent for 
 ### Live sources by country (top 15)
 | Country | Sources |
 |---|---|
-| US | 146,893 |
-| DE | 50,025 |
-| RU | 48,609 |
-| GB | 41,862 |
-| NL | 39,582 |
-| CA | 39,045 |
-| SG | 35,064 |
-| FR | 34,402 |
-| AE | 32,147 |
-| SC | 31,302 |
-| ID | 28,313 |
-| CN | 27,200 |
-| UA | 25,945 |
-| IN | 24,474 |
-| RO | 23,985 |
+| US | 122,668 |
+| DE | 41,734 |
+| RU | 40,275 |
+| GB | 37,137 |
+| CA | 35,046 |
+| NL | 34,434 |
+| SG | 30,369 |
+| FR | 29,151 |
+| AE | 27,806 |
+| SC | 27,206 |
+| ID | 23,522 |
+| CN | 22,416 |
+| UA | 20,976 |
+| RO | 20,545 |
+| IN | 20,251 |
 
 ### By protocol
 | Protocol | Sources |
 |---|---|
-| http | 104,525 |
-| unknown / mixed | 82,634 |
-| https | 67,258 |
-| socks5 | 54,351 |
-| socks4 | 47,470 |
+| http | 87,134 |
+| unknown / mixed | 63,684 |
+| https | 57,086 |
+| socks5 | 45,855 |
+| socks4 | 40,721 |
 
 ## Notes
 - These are **source URLs**, not proxies. Free proxies come and go — always verify before use.
@@ -100,5 +97,3 @@ Need the proxies themselves for ping / light HTTP requests, or traffic sent for 
 ⭐ Star the repo if it saves you time — fresh proxies every day, new sources every 3 days.
 
 📣 **Follow on Telegram for daily free proxies** (HTTP · HTTPS · SOCKS5) → [t.me/addgood_free_proxies](https://t.me/addgood_free_proxies)
-
-<sub>Tags: #ADGood #addgood #FreeProxy #FreeProxyList #ProxyList #ProxySources #ProxyScraper #HTTPProxy #HTTPSProxy #SOCKS4 #SOCKS5 #PingProxy #ProxyChecker #DailyProxy #KoreaProxy #ProxyByCountry #WebTraffic #SEOTraffic #PingTraffic #TrafficBot #NaverTraffic #GoogleTraffic #RankBoost #addgood.dpdns.org — https://addgood.dpdns.org</sub>
